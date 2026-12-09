@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dinara | دينارا للخدمات التعليمية والحلول التقنية</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-variant": "#e0e3e5",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "surface": "#f7fafc",
+            "inverse-primary": "#accae8",
+            "secondary": "#006a6a",
+            "surface-tint": "#44617c",
+            "tertiary-fixed-dim": "#efbd90",
+            "tertiary-fixed": "#ffdcc0",
+            "on-surface": "#181c1e",
+            "surface-dim": "#d7dadc",
+            "on-primary-fixed": "#001d32",
+            "on-secondary-fixed-variant": "#004f50",
+            "on-surface-variant": "#43474d",
+            "on-secondary-container": "#007070",
+            "on-error-container": "#93000a",
+            "on-background": "#181c1e",
+            "primary-fixed-dim": "#accae8",
+            "background": "#f7fafc",
+            "outline": "#73777e",
+            "on-tertiary-fixed-variant": "#623f1d",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e5e9eb",
+            "inverse-on-surface": "#eef1f3",
+            "secondary-fixed-dim": "#67d8d7",
+            "on-secondary-fixed": "#002020",
+            "outline-variant": "#c3c7cd",
+            "inverse-surface": "#2d3133",
+            "on-tertiary-container": "#b4875f",
+            "on-primary-fixed-variant": "#2c4963",
+            "error": "#ba1a1a",
+            "on-primary-container": "#7693af",
+            "surface-bright": "#f7fafc",
+            "on-error": "#ffffff",
+            "tertiary-container": "#3f2203",
+            "surface-container": "#ebeef0",
+            "secondary-container": "#85f4f4",
+            "surface-container-low": "#f1f4f6",
+            "on-secondary": "#ffffff",
+            "primary": "#001627",
+            "tertiary": "#231000",
+            "on-tertiary-fixed": "#2d1600",
+            "secondary-fixed": "#85f4f4",
+            "error-container": "#ffdad6",
+            "primary-container": "#082b43",
+            "primary-fixed": "#cde5ff",
+            "surface-container-highest": "#e0e3e5"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "2rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "headline-sm": ["IBM Plex Sans Arabic"],
+            "headline-xl": ["IBM Plex Sans Arabic"],
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "label-md": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"],
+            "label-lg": ["IBM Plex Sans Arabic"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "headline-xl-mobile": ["IBM Plex Sans Arabic"],
+            "headline-md": ["IBM Plex Sans Arabic"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "headline-lg": ["IBM Plex Sans Arabic"],
+            "headline-lg-mobile": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "headline-sm": ["20px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "headline-xl": ["40px", { "lineHeight": "56px", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "18px", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "40px", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "headline-lg": ["32px", { "lineHeight": "44px", "fontWeight": "700" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "34px", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- 1. Top Navigation Bar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface-container-lowest border-b border-outline-variant shadow-sm">
+<nav class="flex justify-between items-center w-full max-w-7xl mx-auto px-8 py-4">
+<!-- Rightmost: Dinara logo + brand name -->
+<a class="flex items-center gap-3 group" href="#">
+<img alt="Dinara Logo" class="h-9 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3JTO6Ar-_K_9fKXS7orLa0Rx0lRoQJlr92Yi6n8GnsFDBcYeTGzj3MFAQmZIX9wq9L1L2fLR7h0HFa-OgojSd_wKxchb6Lek3rVmxX8RfFw1DfIK_3ro7-811GUGbmeM-S1Uus-FpBJnHIR3ri7I7R9NzD9GXQXP88FHntlHjEF7KdyG8TPfakWTMhcbcJVYGmUQq3XQK5DpX8rHNjLYDC1k58Ae5-yeD4aOLMAynqX2qt47lu4s"/>
+<span class="font-headline-sm text-headline-sm text-primary-container font-bold tracking-tight">Dinara</span>
+</a>
+<!-- Center: Arabic navigation links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-secondary transition-colors duration-200" href="#about">من نحن</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-secondary transition-colors duration-200" href="#services">خدماتنا</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-secondary transition-colors duration-200" href="#vision">رؤيتنا</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-secondary transition-colors duration-200" href="#contact">تواصل معنا</a>
+</div>
+<!-- Leftmost: CTA button -->
+<div class="flex items-center">
+<a class="bg-primary-container text-on-primary hover:bg-primary transition-all duration-200 active:scale-95 rounded-lg px-5 py-2.5 font-label-lg text-label-lg shadow-sm" href="#contact">
+          ابدأ الآن
+        </a>
+</div>
+</nav>
+</header>
+<main>
+<!-- 2. Hero Section -->
+<section class="bg-surface-container-lowest border-b border-outline-variant">
+<div class="max-w-7xl mx-auto px-8 py-20 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Right Column: Text & CTAs -->
+<div class="lg:col-span-6 flex flex-col items-start gap-6">
+<span class="inline-flex items-center gap-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-full px-4 py-1.5 font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+            خدمات تعليمية وحلول تكنولوجية
+          </span>
+<h1 class="font-headline-xl text-headline-xl text-primary-container leading-tight">
+            حوّل أفكارك إلى حلول عملية على أرض الواقع
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            نُمكّن الأفراد والمؤسسات من خلال برامج تدريبية تطبيقية، وأنظمة برمجية متكاملة، وبنية تحتية تقنية موثوقة تفتح آفاقاً جديدة للنمو والتميز في سوق العمل.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="bg-primary-container text-on-primary hover:bg-primary transition-all duration-200 active:scale-95 rounded-lg px-6 py-3 font-label-lg text-label-lg shadow-sm inline-flex items-center gap-2" href="#services">
+<span>خدماتنا</span>
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+</a>
+<a class="bg-surface-container-lowest text-secondary border border-secondary hover:bg-surface transition-all duration-200 active:scale-95 rounded-lg px-6 py-3 font-label-lg text-label-lg" href="#contact">
+              تواصل معنا
+            </a>
+</div>
+</div>
+<!-- Left Column: Structured Static Visual UI Card -->
+<div class="lg:col-span-6">
+<div class="bg-surface border border-outline-variant rounded-xl p-6 shadow-sm">
+<!-- Card Header -->
+<div class="flex items-center justify-between pb-4 mb-5 border-b border-outline-variant">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined">route</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">مسار النمو والتحول الرقمي</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">من التعلم التطبيقي إلى جاهزية سوق العمل</p>
+</div>
+</div>
+<span class="bg-secondary/10 text-secondary rounded-full px-3 py-1 font-label-sm text-label-sm">منظومة متكاملة</span>
+</div>
+<!-- Growth Path Steps -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Step 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="w-8 h-8 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">school</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">01</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-primary-container">التعلم والتأهيل العملي</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">برامج تدريبية موجهة لتطوير المهارات التطبيقية.</p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="w-8 h-8 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">code</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">02</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-primary-container">الأنظمة البرمجية</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تطوير تطبيقات ومواقع وقواعد بيانات مخصصة.</p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="w-8 h-8 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">lan</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">03</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-primary-container">الشبكات والبنية التحتية</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">تصميم وإدارة شبكات الحاسب وحلول IT.</p>
+</div>
+<!-- Step 4 -->
+<div class="bg-primary-container text-on-primary rounded-lg p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="w-8 h-8 rounded-lg bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">rocket_launch</span>
+</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">04</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-primary">سوق العمل والحلول العملية</h4>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">جاهزية حقيقية ومشاريع قابلة للتطبيق.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. About Us Section ("من نحن") -->
+<section class="bg-surface-container-lowest border-b border-outline-variant" id="about">
+<div class="max-w-7xl mx-auto px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Right Column -->
+<div class="lg:col-span-6 flex flex-col items-start gap-5">
+<span class="font-label-lg text-label-lg text-secondary">من نحن</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">
+            نُمكّن الأفراد والشركات بالتعليم العملي والتقنية
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Dinara هي شركة خدمات تعليمية وحلول تكنولوجية مكرسة لمساعدة الأفراد والشركات على التعلم والنمو وتحويل الأفكار إلى حلول عملية قابلة للتطبيق على أرض الواقع.
+          </p>
+<!-- 3 Horizontal Strength Points -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full pt-4">
+<div class="flex items-center gap-2.5 bg-surface border border-outline-variant rounded-lg px-3.5 py-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span class="font-label-md text-label-md text-primary-container">تدريب عملي تطبيقي</span>
+</div>
+<div class="flex items-center gap-2.5 bg-surface border border-outline-variant rounded-lg px-3.5 py-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span class="font-label-md text-label-md text-primary-container">أنظمة برمجية وحلول IT مخصصة</span>
+</div>
+<div class="flex items-center gap-2.5 bg-surface border border-outline-variant rounded-lg px-3.5 py-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span class="font-label-md text-label-md text-primary-container">جاهزية حقيقية لسوق العمل</span>
+</div>
+</div>
+</div>
+<!-- Left Column: Geometric Visual Composition / Static UI Card Group -->
+<div class="lg:col-span-6">
+<div class="grid grid-cols-12 gap-4">
+<!-- Top Large Card: Education -->
+<div class="col-span-12 bg-surface border border-outline-variant rounded-xl p-6 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary-container">التعليم والتدريب المهني</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">مناهج تطبيقية تواكب متطلبات المؤسسات</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-2xl">verified</span>
+</div>
+<!-- Bottom Right Card: Programming -->
+<div class="col-span-12 sm:col-span-6 bg-primary-container text-on-primary rounded-xl p-6 flex flex-col justify-between gap-6">
+<div class="w-11 h-11 rounded-lg bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">terminal</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-primary mb-1">البرمجة والتطوير</h4>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">تطبيقات ويب وهواتف ذكية وأنظمة مؤسسية</p>
+</div>
+</div>
+<!-- Bottom Left Card: Infrastructure -->
+<div class="col-span-12 sm:col-span-6 bg-surface border border-outline-variant rounded-xl p-6 flex flex-col justify-between gap-6">
+<div class="w-11 h-11 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">dns</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-primary-container mb-1">البنية التحتية</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">شبكات مستقرة وحلول تقنية عالية الاعتمادية</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Our Services Section ("خدماتنا") -->
+<section class="bg-surface border-b border-outline-variant" id="services">
+<div class="max-w-7xl mx-auto px-8 py-20">
+<!-- Centered Section Title -->
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="font-label-lg text-label-lg text-secondary block mb-2">خدماتنا</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-3">
+            حلول متكاملة للتعليم والتقنية
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            نقدم باقة متخصصة من الخدمات المصممة لتلبية احتياجات الأفراد والمؤسسات التعليمية والشركات.
+          </p>
+</div>
+<!-- 4-Column Static Card Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 shadow-sm flex flex-col gap-4 hover:border-secondary transition-colors duration-200">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">school</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">التدريب والتعليم</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              تنظيم وتقديم الدورات التدريبية، وبرامج التطوير التعليمي والمهني، وتنمية المهارات العملية للطلاب والخريجين والباحثين عن عمل.
+            </p>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 shadow-sm flex flex-col gap-4 hover:border-secondary transition-colors duration-200">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">developer_mode</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">تطوير البرمجيات والتطبيقات</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              تصميم وتطوير المواقع الإلكترونية، وتطبيقات الهواتف الذكية، والأنظمة الإلكترونية، وقواعد البيانات، وتقديم حلول برمجية مصممة خصيصاً لاحتياجات الأفراد والشركات.
+            </p>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 shadow-sm flex flex-col gap-4 hover:border-secondary transition-colors duration-200">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">router</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">الشبكات وحلول تكنولوجيا المعلومات</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              تصميم وتنفيذ شبكات الحاسب والبنية التحتية للإنترنت، وتهيئة أجهزة الشبكات، وتقديم خدمات إدارة وصيانة الشبكات.
+            </p>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 shadow-sm flex flex-col gap-4 hover:border-secondary transition-colors duration-200">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">movie_edit</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">إنتاج المحتوى الرقمي</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              ابتكار التصاميم الجرافيكية والمواد الإعلانية، وإنتاج الفيديوهات التعليمية والتسويقية، وتطوير المحتوى السمعي والبصري والتقارير الرقمية والعروض التقديمية.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Our Vision Section ("رؤيتنا") -->
+<section class="bg-primary-container text-on-primary" id="vision">
+<div class="max-w-7xl mx-auto px-8 py-20">
+<div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-6 mb-14">
+<span class="inline-flex items-center gap-2 bg-secondary/20 text-secondary-fixed border border-secondary-fixed/30 rounded-full px-4 py-1.5 font-label-md text-label-md">
+            رؤيتنا
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-on-primary leading-relaxed">
+            "سد الفجوة بين التعليم والتكنولوجيا وسوق العمل من خلال تقديم خدمات عملية تمكّن الأفراد وتدعم الشركات وتحوّل الأفكار إلى فرص حقيقية."
+          </h2>
+</div>
+<!-- 3 Clean Static Pillar Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Pillar 1 -->
+<div class="bg-primary/60 border border-outline/40 rounded-xl p-6 flex flex-col items-center text-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">auto_stories</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">التعليم</h3>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">
+              تطوير مهارات عملية حقيقية تواكب احتياجات العصر الرقمي.
+            </p>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-primary/60 border border-outline/40 rounded-xl p-6 flex flex-col items-center text-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">memory</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">التكنولوجيا</h3>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">
+              بناء أنظمة برمجية وبنية تحتية تقنية موثوقة وفعالة.
+            </p>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-primary/60 border border-outline/40 rounded-xl p-6 flex flex-col items-center text-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">work_outline</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">فرص سوق العمل</h3>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">
+              تمكين الكوادر والشركات من تحقيق نمو مستدام ونتائج ملموسة.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Contact Us & Contact Form ("تواصل معنا") -->
+<section class="bg-surface" id="contact">
+<div class="max-w-7xl mx-auto px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Right Column: Contact Info -->
+<div class="lg:col-span-5 flex flex-col items-start gap-6">
+<span class="inline-flex items-center gap-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-full px-4 py-1.5 font-label-md text-label-md">
+            تواصل معنا
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">
+            ابدأ رحلتك مع Dinara
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            يسعدنا تواصلك معنا للاستفسار عن برامجنا التدريبية أو طلب استشارة تقنية مخصصة لمؤسستك أو مشروعك.
+          </p>
+<!-- Structured Contact Items -->
+<div class="flex flex-col gap-4 w-full pt-2">
+<div class="flex items-center gap-4 bg-surface-container-lowest border border-outline-variant rounded-xl p-4">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">البريد الإلكتروني</p>
+<p class="font-label-lg text-label-lg text-primary-container" dir="ltr">info@dinara.edu</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-lowest border border-outline-variant rounded-xl p-4">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">رقم الهاتف</p>
+<p class="font-label-lg text-label-lg text-primary-container" dir="ltr">+966 50 000 0000</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-lowest border border-outline-variant rounded-xl p-4">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">الموقع</p>
+<p class="font-label-lg text-label-lg text-primary-container">الرياض، المملكة العربية السعودية</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-lowest border border-outline-variant rounded-xl p-4">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">مواعيد العمل</p>
+<p class="font-label-lg text-label-lg text-primary-container">الأحد – الخميس: 9:00 صباحاً – 5:00 مساءً</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Left Column: Static Contact Form Card -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 shadow-sm">
+<form action="#" class="flex flex-col gap-5" method="POST">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<!-- الاسم الكامل -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-primary-container" for="full_name">الاسم الكامل</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-secondary focus:ring-2 focus:ring-secondary/25 outline-none transition-all" id="full_name" name="full_name" placeholder="أدخل اسمك الكامل" type="text"/>
+</div>
+<!-- البريد الإلكتروني -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-primary-container" for="email">البريد الإلكتروني</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-secondary focus:ring-2 focus:ring-secondary/25 outline-none transition-all" id="email" name="email" placeholder="name@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<!-- رقم الهاتف -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-primary-container" for="phone">رقم الهاتف</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-secondary focus:ring-2 focus:ring-secondary/25 outline-none transition-all" id="phone" name="phone" placeholder="05xxxxxxxx" type="tel"/>
+</div>
+<!-- الخدمة المطلوبة -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-primary-container" for="service">الخدمة المطلوبة</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2.5 font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/25 outline-none transition-all" id="service" name="service">
+<option value="">اختر الخدمة المطلوبة</option>
+<option value="training">التدريب والتعليم</option>
+<option value="software">تطوير البرمجيات والتطبيقات</option>
+<option value="networks">الشبكات وحلول تكنولوجيا المعلومات</option>
+<option value="content">إنتاج المحتوى الرقمي</option>
+</select>
+</div>
+</div>
+<!-- الرسالة -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-primary-container" for="message">الرسالة</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-secondary focus:ring-2 focus:ring-secondary/25 outline-none transition-all resize-none" id="message" name="message" placeholder="اكتب تفاصيل استفسارك أو مشروعك هنا..." rows="4"></textarea>
+</div>
+<!-- Submit Button -->
+<button class="w-full bg-primary-container text-on-primary hover:bg-secondary transition-colors duration-200 active:scale-95 rounded-lg px-6 py-3.5 font-label-lg text-label-lg shadow-sm" type="submit">
+                إرسال الرسالة
+              </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 7. Footer -->
+<footer class="docked full-width bottom bg-primary-container text-on-primary border-t border-primary-container">
+<div class="w-full max-w-7xl mx-auto px-8 py-12 flex flex-col gap-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<!-- Brand & Bio -->
+<div class="flex flex-col gap-3 max-w-md">
+<div class="flex items-center gap-3">
+<img alt="Dinara Logo" class="h-8 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3JTO6Ar-_K_9fKXS7orLa0Rx0lRoQJlr92Yi6n8GnsFDBcYeTGzj3MFAQmZIX9wq9L1L2fLR7h0HFa-OgojSd_wKxchb6Lek3rVmxX8RfFw1DfIK_3ro7-811GUGbmeM-S1Uus-FpBJnHIR3ri7I7R9NzD9GXQXP88FHntlHjEF7KdyG8TPfakWTMhcbcJVYGmUQq3XQK5DpX8rHNjLYDC1k58Ae5-yeD4aOLMAynqX2qt47lu4s"/>
+<span class="font-headline-sm text-headline-sm text-on-primary font-bold">Dinara</span>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">
+            شركة خدمات تعليمية وحلول تكنولوجية مكرسة لتمكين الأفراد والشركات وتحويل الأفكار إلى حلول عملية قابلة للتطبيق.
+          </p>
+</div>
+<!-- Quick Links -->
+<div class="flex flex-wrap items-center gap-6">
+<a class="text-inverse-on-surface font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#about">من نحن</a>
+<a class="text-inverse-on-surface font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#services">خدماتنا</a>
+<a class="text-inverse-on-surface font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#vision">رؤيتنا</a>
+<a class="text-inverse-on-surface font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#contact">تواصل معنا</a>
+</div>
+<!-- Social Media Icons -->
+<div class="flex items-center gap-3">
+<a aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-primary/60 border border-outline/40 text-secondary-fixed hover:bg-secondary hover:text-on-secondary flex items-center justify-center transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+<a aria-label="Website" class="w-9 h-9 rounded-lg bg-primary/60 border border-outline/40 text-secondary-fixed hover:bg-secondary hover:text-on-secondary flex items-center justify-center transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-lg">language</span>
+</a>
+<a aria-label="Email" class="w-9 h-9 rounded-lg bg-primary/60 border border-outline/40 text-secondary-fixed hover:bg-secondary hover:text-on-secondary flex items-center justify-center transition-colors duration-200" href="mailto:info@dinara.edu">
+<span class="material-symbols-outlined text-lg">mail</span>
+</a>
+</div>
+</div>
+<!-- Copyright Line -->
+<div class="pt-6 border-t border-outline/30 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-body-sm text-body-sm text-inverse-on-surface">
+          © 2025 دينارا للخدمات التعليمية والحلول التقنية. جميع الحقوق محفوظة.
+        </p>
+<p class="font-body-sm text-body-sm text-inverse-on-surface">
+          Dinara Educational Services
+        </p>
+</div>
+</div>
+</footer>
+</body></html>
